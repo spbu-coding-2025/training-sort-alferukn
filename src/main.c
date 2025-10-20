@@ -31,6 +31,6 @@ int main(void){
         sort_ar(array_numbers, count);
 
         for(int i = 0; i < count; i++){
-                printf("%d\n", array_numbers[i]);
+                printf("%d ", array_numbers[i]);
         }
 }
